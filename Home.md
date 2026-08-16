@@ -1,1 +1,3 @@
-Welcome to the Warhammer Scheduler wiki!
+# Warhammer Scheduler wiki!
+***
+Find Patch Notes for both the code and website.
