@@ -1,4 +1,23 @@
-# **August 15th, 2026**
+# **August 16th, 2026 [v1.7]**
+
+## Bug Fixes
+### February 29th [Issue #12]
+* Added code to check if the current year is a leap year (photo of flow chart used).
+* If the year is a leap year the code will adapt the date (February 30 --> March 1).
+<img width="822" height="649" alt="Screenshot 2026-08-16 190911" src="https://github.com/user-attachments/assets/494e9a9b-9812-438e-8e65-444d285b736b" />
+
+### 2026 Constant [Issue #13]
+* The year is now set to be the current year instead of 2026, therefore when the input year is before the current year it is set to the current year not 2026.
+
+## Aditions
+### Clear Comments [Issue #10]
+* Added comments throughout the code to improve readability.
+* 4 Comments added to section 1.
+* 18 Comments added to section 2.
+* 3 Comments added to section 3.
+* 4 other comments added.
+
+# **August 15th, 2026 [v1.6]**
 
 ## **Added Console Logging**
 ### console.log() 
