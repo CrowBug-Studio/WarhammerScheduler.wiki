@@ -1,4 +1,4 @@
 # August 15th, 2026
 * Removed Forms2Cal Addon
 * Updated Banner
-* Updated 
+* Updated [Backend Code](https://github.com/CrowBug-Studios/WarhammerScheduler/wiki/Backend-Code-Patch-Notes)
